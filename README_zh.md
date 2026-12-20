@@ -71,7 +71,7 @@ Sphinx 自带的中文搜索依赖 jieba 分词库，生成的脚本在浏览器
 作者：Shihao Ru，新加坡南洋理工大学（NTU）Weibo Gao 教授课题组。
 
 - 手册正文和插图（`source/`、`source_en/` 里的各章，README 和 `notes/`）按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授权，见 [LICENSE-docs](LICENSE-docs)。
-- 代码（`examples/`、`examples_en/`、`helpers/`、`tools/`、`check_examples.py`，以及 Sphinx 的配置、模板和样式表）按 MIT 许可证授权，见 [LICENSE](LICENSE)。
+- 代码（`examples/`、`examples_en/`、`helpers/`、`tools/`、`check_examples.py`，以及 Sphinx 的配置、模板和样式表）按 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) 授权。
 
 ## 免责声明
 

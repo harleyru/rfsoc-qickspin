@@ -71,7 +71,7 @@ Sphinx's built-in Chinese search needs the jieba segmentation library, and in Sp
 Author: Shihao Ru, group of Prof. Weibo Gao, Nanyang Technological University (NTU), Singapore.
 
 - The text and figures of the manual (the chapters in `source/` and `source_en/`, the READMEs, and `notes/`) are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [LICENSE-docs](LICENSE-docs).
-- The code (`examples/`, `examples_en/`, `helpers/`, `tools/`, `check_examples.py`, and the Sphinx configuration, templates, and style sheets) is licensed under the MIT License. See [LICENSE](LICENSE).
+- The code (`examples/`, `examples_en/`, `helpers/`, `tools/`, `check_examples.py`, and the Sphinx configuration, templates, and style sheets) is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
 
 ## Disclaimer
 

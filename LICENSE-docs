@@ -14,6 +14,6 @@ Suggested credit:
     "RFSoC QICKspin User Manual" by Shihao Ru, Weibo Gao group, Nanyang Technological University,
     https://github.com/harleyru/rfsoc-qickspin, licensed under CC BY 4.0.
 
-The code in this repository is licensed under the MIT License (see LICENSE): examples/, examples_en/, helpers/,
-tools/, check_examples.py, and the Sphinx configuration, templates and style sheets in source/ and source_en/
-(conf.py, _templates/, _static/).
+The code in this repository is licensed under the MIT + NO CLAUDE License (MITNC-1.0). See LICENSE.
+This covers examples/, examples_en/, helpers/, tools/, check_examples.py, and the Sphinx configuration,
+templates and style sheets in source/ and source_en/ (conf.py, _templates/, _static/).
